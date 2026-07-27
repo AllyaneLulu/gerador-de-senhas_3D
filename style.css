@@ -1,7 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
 :root{
-   --branco: white;
-   --cor-de-fundo: #00162E;
-   --fundo-senha: #00244D;
-   --fundo-texto: #00
-   --borda:
+--branco:rgb(242, 242, 243);
+--cor-de-fundo: #1467e4;
+--fundo-senha: #2c3749;
+--fundo-texto: #91c0fd;
+--borda: #87a9cf;
+--fonte: "Roboto Slab",sans-serif;
+}
+*{
+font-weight:400;
+}
+body{
+color:var(--branco)
+background-color var(--cor-de-fundo);
+font-family: var(--roboto)
+}
+.titulo-principal{
+   font-family: var(--fonte);
+   font-size: 32px;
+}
+.titulo-secundario{
+   font-size:24px;
+   text-align: center;
+   margin:80px;
+}
+.conteudo-titulo{
+   text-align: center;
+   margin-top: 80px;
+}
+.cadeado-conteudo{
+   width: 100px;
 }
